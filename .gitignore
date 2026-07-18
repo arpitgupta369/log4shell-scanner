@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+
+# NOTE: the sample jars under samples/ are intentionally committed as test data,
+# so we do NOT ignore *.jar globally here.
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
